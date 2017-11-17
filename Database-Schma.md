@@ -8,7 +8,6 @@
       :session_token,
       :department_name,
       :bio
-      #many to many for projects
     },
     tasks: {
       :user_id,
