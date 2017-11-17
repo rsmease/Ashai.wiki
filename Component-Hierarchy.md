@@ -1,1 +1,1 @@
-![My Unicorn](https://github.com/unicorn.png)
+![Splash Page](https://github.com/rsmease/asshaii/blob/master/docs/Wireframes-Update/Asshaii-Splash_Final.png)
