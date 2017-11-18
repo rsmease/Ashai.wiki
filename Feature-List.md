@@ -19,7 +19,7 @@ Bonus
 ## Tasks
 * Users may add tasks
 * Tasks may be marked as complete
-* Users can sort task view
+* Users may sort task view
 * Task view can be altered to show or hide completed tasks
 
 Bonus
@@ -27,5 +27,14 @@ Bonus
 * Users may set due dates on tasks
 * Users may sort tasks by assignee
 * Users may sort tasks by due date
-* Users can drag and drop to rearrange tasks
+* Users may drag and drop to rearrange tasks
+
+## Projects 
+* Users can create and view projects
+* Tasks may be assigned to projects
+
+Bonus
+* In their main tasks panel, users may sort tasks by project
+
+
 
