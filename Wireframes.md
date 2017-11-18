@@ -1,10 +1,21 @@
 # Style Guide
 
-#14aaf5 - ![a](https://placehold.it/15/14aaf5/000000?text=+)
-#FFFFF - ![b](https://placehold.it/15/FFFFF/000000?text=+) 
-#ff5263 - ![c](https://placehold.it/15/ff5263/000000?text=+) 
-#fcbd01 - ![c](https://placehold.it/15/fcbd01/000000?text=+)
-#ed4758 - ![c](https://placehold.it/15/ed4758/000000?text=+)
+## Font Guidelines
+
+* Segoe UI server as primary front-family
+* Font Sizing:
+  * Default: 13px
+  * MainAppHeader, TaskDetailsContainer: 24px
+  * TaskListHeader: 20px
+  * TaskHistory: 11px
+
+## Color Palette
+
+* #14aaf5 - ![a](https://placehold.it/15/14aaf5/000000?text=+)
+* #FFFFF - ![b](https://placehold.it/15/FFFFF/000000?text=+) 
+* #ff5263 - ![c](https://placehold.it/15/ff5263/000000?text=+) 
+* #fcbd01 - ![c](https://placehold.it/15/fcbd01/000000?text=+)
+* #ed4758 - ![c](https://placehold.it/15/ed4758/000000?text=+)
 
 # Splash Page
 
