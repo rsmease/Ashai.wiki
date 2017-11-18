@@ -27,7 +27,9 @@
 
 # Logo 
 
-![Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii.png)
+The logo is an intentional reference to the three orbs used by Asana, but it is also a Game of Thrones allusion to the three dragon eggs that were given to Dany Targaryen as a wedding gift. The dragon eggs are said to have come from the Shadow Lands beyond Asshai.
+
+![Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii_squarecrop.png)
 
 
 # Splash Page
