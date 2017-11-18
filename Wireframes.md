@@ -1,3 +1,7 @@
+# Style Guide
+
+![test](https://placehold.it/15/14aaf5/000000?text=+)
+
 # Splash Page
 
 ![Splash Page](https://github.com/rsmease/asshaii/blob/master/docs/Wireframes-Update/Asshaii-Splash_Final.png)
