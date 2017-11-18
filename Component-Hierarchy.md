@@ -42,7 +42,7 @@
 * ui
 * session
 
-###Components
+### Components
 
 * NavBar
   * TaskOptionsContainer
@@ -85,6 +85,23 @@
    * ProjectLinks
 
 ## MainApp
+
+### Routes 
+
+* /app
+* /app/tasks
+* /app/tasks/:id
+* /app/projects/:id
+* /app/teams/:id
+
+### State
+
+* tasks
+* projects
+* teams
+* session
+
+### Components
 
 * MainApp
   * MainAppHeader
