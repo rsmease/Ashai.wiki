@@ -13,7 +13,7 @@
 
 |color|hex|codename|
 |---|---|---|
-|a|b|c|
+|![a](https://placehold.it/15/222b37/000000?text=+)|b|c|
 
 * ![a](https://placehold.it/15/222b37/000000?text=+) #222b37
 * ![a](https://placehold.it/15/151b26/000000?text=+) #151b26
