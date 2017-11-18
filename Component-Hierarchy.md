@@ -2,6 +2,7 @@
 * Root
   * App
     * NavBar
+    * SideNavBar
     * MainPage
     * Footer
 * Splash
