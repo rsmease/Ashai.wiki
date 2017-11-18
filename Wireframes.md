@@ -13,16 +13,16 @@
 
 |color|hex|codename|usage
 |---|---|---|---|
-|![a](https://placehold.it/15/ffffff/000000?text=+)|#ffffff|white-walker|default background color|
-|![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|targaryen-silver-light| completed tasks, pill backgrounds|
-|![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|targaryen-silver-dark| incomplete tasks, borders | 
-|![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af| dragonstone | SideNavBar detail text, TextHistory text |
-|![a](https://placehold.it/15/222b37/000000?text=+)|#222b37|name|
-|![a](https://placehold.it/15/151b26/000000?text=+)|#151b26|name|
-|![a](https://placehold.it/15/ff5263/000000?text=+)|#ff5263|name|
-|![a](https://placehold.it/15/ed4758/000000?text=+)|#ed4758|name|
-|![a](https://placehold.it/15/fcbd01/000000?text=+)|#fcbd01|name|
-|![a](https://placehold.it/15/25e8c8/000000?text=+)|#25e8c8|name|
+|![a](https://placehold.it/15/ffffff/000000?text=+)|#ffffff|white-walker|default background |
+|![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|targaryen-silver-light| completed tasks, pill background|
+|![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|targaryen-silver-dark| incomplete tasks, borders, pill text | 
+|![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af| dragonstone-gray | SideNavBar detail text, TextHistory text |
+|![a](https://placehold.it/15/222b37/000000?text=+)|#222b37| nights-watch-black | default text |
+|![a](https://placehold.it/15/151b26/000000?text=+)|#151b26| tarth-sapphire | SideNavBar background |
+|![a](https://placehold.it/15/ff5263/000000?text=+)|#ff5263| sansa-pink | core gradient component | 
+|![a](https://placehold.it/15/ed4758/000000?text=+)|#ed4758| melisandre-red | incomplete tasks |
+|![a](https://placehold.it/15/fcbd01/000000?text=+)|#fcbd01| cersei-green | core gradient component, upgrade button background | 
+|![a](https://placehold.it/15/25e8c8/000000?text=+)|#25e8c8| |
 |![a](https://placehold.it/15/14aaf5/000000?text=+)|#14aaf5|name|
 
 
