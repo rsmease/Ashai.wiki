@@ -3,7 +3,7 @@
   entities: {
     users: {
       :name,
-      :username,
+      :email,
       :password_digest,
       :session_token,
       :bio,
@@ -17,7 +17,7 @@
       :completion_status,
       :description,
       :assignee_id,
-      :parent_id
+      :parent_task_id
     },
     :projects {
       :project_owner_id,
