@@ -1,4 +1,4 @@
-## Functional Component Hierarchy
+## Summary
 * Root
   * App
     * NavBar
