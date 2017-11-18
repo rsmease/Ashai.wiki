@@ -31,9 +31,18 @@
    * FooterLinksContainer
      * FooterLinks
  
-   
-
 ## NavBar
+
+### Routes
+
+* /app
+
+### State
+
+* ui
+* session
+
+###Components
 
 * NavBar
   * TaskOptionsContainer
@@ -52,8 +61,21 @@
 
 ## SideNavBar
 
+### Routes 
+
+* /app
+
+### State
+
+* session
+* teams
+* projects
+
+### Components
+
 * SideNavBar
   * Logo
+  * ToggleSideBarButton
   * TeamsContainer
     * TeamMemberLinks
     * InviteNewMember
