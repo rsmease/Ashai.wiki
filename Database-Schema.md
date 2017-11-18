@@ -6,7 +6,8 @@
       :username,
       :password_digest,
       :session_token,
-      :bio
+      :bio,
+      :profile_image_url
     },
     tasks: {
       :creator_id,
