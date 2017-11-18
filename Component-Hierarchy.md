@@ -18,6 +18,8 @@
 
 * session
 
+### Components
+
 * Splash
   * Logo
   * SessionFormContainer
