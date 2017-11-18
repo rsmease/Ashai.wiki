@@ -3,30 +3,28 @@
   entities: {
     users: {
       :name,
-      :nickname,
+      :username,
       :password_digest,
       :session_token,
-      :department_name,
       :bio
     },
     tasks: {
-      :user_id,
+      :creator_id,
       :project_id,
-      :task_name,
-      :task_due_date,
-      :task_completion_status,
-      :task_description
-    },
-    subtasks: {
-      :task_id,
-      :subtask_name,
-      :subtask_due_date,
-      :subtask_completio_status,
-      :subtask_description
+      :name,
+      :due_date,
+      :completion_status,
+      :description,
+      :assignee_id,
+      :parent_id
     },
     :projects {
       :project_owner_id,
-      :project_description
+      :description
+    },
+    :team {
+      :team_owner_id,
+      :description
     }
   },
   sessions: {
