@@ -11,9 +11,9 @@
 
 ## Color Palette
 
-|color|hex|codename|
-|---|---|---|
-|![a](https://placehold.it/15/ffffff/000000?text=+)|#ffffff|name|
+|color|hex|codename|usage
+|---|---|---|---|
+|![a](https://placehold.it/15/ffffff/000000?text=+)|#ffffff|white-walker|default background color|
 |![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|name|
 |![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|name|
 |![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af|name|
