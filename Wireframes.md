@@ -14,9 +14,9 @@
 |color|hex|codename|usage
 |---|---|---|---|
 |![a](https://placehold.it/15/ffffff/000000?text=+)|#ffffff|white-walker|default background color|
-|![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|name|
-|![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|name|
-|![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af|name|
+|![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|targaryen-silver-light| completed tasks, pill backgrounds|
+|![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|targaryen-silver-dark| incomplete tasks, borders | 
+|![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af| dragonstone | SideNavBar detail text, TextHistory text |
 |![a](https://placehold.it/15/222b37/000000?text=+)|#222b37|name|
 |![a](https://placehold.it/15/151b26/000000?text=+)|#151b26|name|
 |![a](https://placehold.it/15/ff5263/000000?text=+)|#ff5263|name|
