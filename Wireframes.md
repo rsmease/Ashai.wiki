@@ -25,6 +25,10 @@
 |![a](https://placehold.it/15/25e8c8/000000?text=+)|#25e8c8| cersei-green | complete task |
 |![a](https://placehold.it/15/14aaf5/000000?text=+)|#14aaf5| night-king-blue | active hover, create new task button |
 
+# Logo 
+
+![Logo}(https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii.png)
+
 
 # Splash Page
 
