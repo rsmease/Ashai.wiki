@@ -1,12 +1,12 @@
 ## Summary
 * Root
+  * Splash
+    * Session Form
+    * Footer
   * App
     * NavBar
     * SideNavBar
     * MainPage
-* Splash
-  * Session Form
-  * Footer
 
 ## Splash
 
