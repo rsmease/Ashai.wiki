@@ -20,11 +20,11 @@
       :parent_task_id
     },
     :projects {
-      :project_owner_id,
+      :owner_id,
       :description
     },
     :team {
-      :team_owner_id,
+      :owner_id,
       :description
     }
   },
