@@ -17,8 +17,8 @@
 |![a](https://placehold.it/15/e0e6e8/000000?text=+)|#e0e6e8|targaryen-silver-light| completed tasks, pill background|
 |![a](https://placehold.it/15/848f99/000000?text=+)|#848f99|targaryen-silver-dark| incomplete tasks, borders, pill text | 
 |![a](https://placehold.it/15/9ca6af/000000?text=+)|#9ca6af| dragonstone-gray | SideNavBar detail text, TextHistory text |
-|![a](https://placehold.it/15/222b37/000000?text=+)|#222b37| nights-watch-black | default text |
-|![a](https://placehold.it/15/151b26/000000?text=+)|#151b26| tarth-sapphire | SideNavBar background |
+|![a](https://placehold.it/15/222b37/000000?text=+)|#222b37| tarth-sapphire | SideNavBar background |
+|![a](https://placehold.it/15/151b26/000000?text=+)|#151b26| nights-watch-black | default text |
 |![a](https://placehold.it/15/ff5263/000000?text=+)|#ff5263| sansa-pink | core gradient component | 
 |![a](https://placehold.it/15/ed4758/000000?text=+)|#ed4758| melisandre-red | incomplete tasks |
 |![a](https://placehold.it/15/fcbd01/000000?text=+)|#fcbd01| lannister-gold | core gradient component, upgrade button background | 
