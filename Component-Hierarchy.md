@@ -4,17 +4,17 @@
     * NavBar
     * SideNavBar
     * MainPage
-    * Footer
 * Splash
   * Session Form
+  * Footer
 
 ## NavBar
 
 * NavBar
   * TaskOptionsContainer
     * TaskOptions
-      * MyTasks
-      * NewTask
+      * MyTasksButton
+      * NewTaskButton
   * SearchBar
   * UserOptionsContainer
     * UpgradeButton
@@ -24,4 +24,32 @@
       * ProfileSettings
         * EditProfileForm
       * LogoutButton
+
+## SideNavBar
+
+* SideNavBar
+  * Logo
+  * TeamsContainer
+    * TeamMemberLinks
+    * InviteNewMember
+    * EditTeamForm
+  * ProjectsContainer
+   * NewProjectButton
+   * ProjectLinks
+
+## MainApp
+
+* MainApp
+  * MainAppHeader
+  * TaskListContainer
+    * TaskListHeader
+      * NewTaskButton
+    * TaskListContainer
+      * TaskList
+        * TaskListIndex
+          * ToggleCompletionButton
+          * UpdateAssigneeButton
+          * UpdateDueDateButton
+
+
 
