@@ -2,7 +2,7 @@
 
 ## Font Guidelines
 
-* Segoe UI server as primary front-family
+* Segoe UI serves as primary font-family
 * Font Sizing:
   * Default: 13px
   * MainAppHeader, TaskDetailsContainer: 24px
