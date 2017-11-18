@@ -8,7 +8,15 @@
   * Session Form
   * Footer
 
-## Splash 
+## Splash
+
+### Routes
+
+* /welcome 
+
+### State
+
+* session
 
 * Splash
   * Logo
