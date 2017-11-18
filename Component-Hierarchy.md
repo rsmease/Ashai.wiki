@@ -1,12 +1,12 @@
 ## Summary
 * Root
-  * Splash
+  * Splash Page
     * Session Form
     * Footer
-  * App
-    * NavBar
-    * SideNavBar
-    * MainPage
+  * Main App
+    * Navigation Bar
+    * Side Navigation Bar
+    * Main Application
 
 ## Splash
 
@@ -21,15 +21,15 @@
 ### Components
 
 * Splash
-  * Logo
-  * SessionFormContainer
-    * SessionForm
-    * GoogleOAuthAlternativeButton
-    * SignUpAlternativeButton
-    * DemoAlternativeButton
+  * `Logo`
+  * `SessionFormContainer`
+    * `SessionForm`
+    * `GoogleOAuthAlternativeButton`
+    * `SignUpAlternativeButton`
+    * `DemoAlternativeButton`
   * Footer
-   * FooterLinksContainer
-     * FooterLinks
+   * `FooterLinksContainer`
+     * `FooterLinks`
  
 ## NavBar
 
