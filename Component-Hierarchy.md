@@ -13,10 +13,10 @@
 * Splash
   * Logo
   * SessionFormContainer
-   * SessionForm
-   * GoogleOAuthAlternativeButton
-   * SignUpAlternativeButton
-   * DemoAlternativeButton
+    * SessionForm
+    * GoogleOAuthAlternativeButton
+    * SignUpAlternativeButton
+    * DemoAlternativeButton
   * Footer
    * FooterLinksContainer
      * FooterLinks
