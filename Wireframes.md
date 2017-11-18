@@ -27,7 +27,7 @@
 
 # Logo 
 
-![Logo}(https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii.png)
+![Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii.png)
 
 
 # Splash Page
