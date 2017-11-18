@@ -70,6 +70,7 @@
 * session
 * teams
 * projects
+* ui
 
 ### Components
 
