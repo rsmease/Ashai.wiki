@@ -1,6 +1,6 @@
 ## users
 
-|  column name   |  data type  |  details  |
+|    column name     |    data type    |    details    |
 | ------------- | ------------- | ------------ |
 | name  | string  | null: false |
 | email  | string  | null: false, unique: true |
@@ -11,7 +11,7 @@
 
 ## tasks
 
-|  column name   |  data type  |  details  |
+|    column name     |    data type    |    details    |
 | ------------- | ------------- | ------------ |
 | creator_id  | integer  | null: false |
 | project_id  | integer  | none |
@@ -24,7 +24,7 @@
 
 ## projects
 
-|  column name   |  data type  |  details  |
+|    column name     |     data type     |    details    |
 | ------------- | ------------- | ------------ |
 | owner_id  | integer  | null: false |
 | project_id  | integer  | none |
@@ -33,7 +33,7 @@
 
 ## teams
 
-|  column name   |  data type  |  details  |
+|     column name     |    data type    |    details    |
 | ------------- | ------------- | ------------ |
 | owner_id  | integer  | null: false |
 | name  | string | null: false |
