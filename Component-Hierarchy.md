@@ -28,8 +28,8 @@
     * `SignUpAlternativeButton`
     * `DemoAlternativeButton`
   * Footer
-   * `FooterLinksContainer`
-     * `FooterLinks`
+    * `FooterLinksContainer`
+      * `FooterLinks`
  
 ## NavBar
 
