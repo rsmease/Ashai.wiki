@@ -2,7 +2,7 @@
 
 ## Font Guidelines
 
-* Segoe UI serves as primary font-family
+* Lato serves as primary font-family
 * Font Sizing:
   * Default: 13px
   * MainAppHeader, TaskDetailsContainer: 24px
@@ -30,6 +30,8 @@
 The logo is an intentional reference to the three orbs used by Asana, but it is also a Game of Thrones allusion to the three dragon eggs that were given to Dany Targaryen as a wedding gift. The dragon eggs are said to have come from the Shadow Lands beyond Asshai.
 
 ![Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/logo_asshaii_squarecrop.png)
+
+![Wide Dimension Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/wide_logo_black.png)
 
 
 # Splash Page
