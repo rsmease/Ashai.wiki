@@ -25,6 +25,10 @@
 |![a](https://placehold.it/15/25e8c8/000000?text=+)|#25e8c8| cersei-green | complete task |
 |![a](https://placehold.it/15/14aaf5/000000?text=+)|#14aaf5| night-king-blue | active hover, create new task button |
 
+# Name
+
+Asshaii (formally, Asshai'i) is language of the land of Asshai, which is famed for its access to magic power. In modern society, technology is magic, and the programmer is, to the civilian, a magician _par excellence_. Asshaii is therefore a piece of technology that enables a new kind of language: the language of collaboration. 
+
 # Logo 
 
 The logo is an intentional reference to the three orbs used by Asana, but it is also a Game of Thrones allusion to the three dragon eggs that were given to Dany Targaryen as a wedding gift. The dragon eggs are said to have come from the Shadow Lands beyond Asshai.
