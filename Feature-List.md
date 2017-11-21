@@ -1,3 +1,10 @@
+## Hosting on Heroku
+* Project development is hosted on Heroku
+* Live production is hosted on Heroku
+
+## Production README.md
+* Production README is available on Github repository homepage
+
 ## User Authentication
 
 * Users must log in to move beyond Splash page
@@ -67,12 +74,6 @@
 * Task history is visible on the task detail page
 * Subtask history is visible on the parent task's detail
 
-## Hosting on Heroku
-* Project development is hosted on Heroku
-* Live production is hosted on Heroku
-
-## Production README.md
-* Production README is available on Github repository homepage
 
 
 
