@@ -12,11 +12,11 @@
 
 ### Routes
 
-* /welcome 
+* `/welcome `
 
 ### State
 
-* session
+* `session`
 
 ### Components
 
