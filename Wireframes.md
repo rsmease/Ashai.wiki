@@ -27,11 +27,11 @@
 
 # Name
 
-Asshaii (formally, Asshai'i) is language of the land of Asshai, which is famed for its access to magic power. In modern society, technology is magic, and the programmer is, to the civilian, a magician _par excellence_. Asshaii is therefore a piece of technology that enables a new kind of language: the language of collaboration. 
+Ashai (formally, Asshai, truncated to avoid confusion about pronunciation) is a city from Game of Thrones famed for its access to magic power. In modern society, technology is magic, and the programmer is, to the civilian, a magician _par excellence_. Ashai is therefore a piece of technology that enables a new kind of language: the language of collaboration. 
 
 # Logo 
 
-The logo is an intentional reference to the three orbs used by Asana, but it is also a Game of Thrones allusion to the three dragon eggs that were given to Dany Targaryen as a wedding gift. The dragon eggs are said to have come from the Shadow Lands beyond Asshai.
+The logo is an intentional reference to the three orbs used by Asana, but it is also a Game of Thrones allusion to the three dragon eggs that were given to Dany Targaryen as a wedding gift. The dragon eggs are said to have come from the Shadow Lands beyond Ashai.
 
 ![Wide Dimension Logo](https://github.com/rsmease/asshaii/blob/master/app/assets/images/wide_logo_black.png)
 
