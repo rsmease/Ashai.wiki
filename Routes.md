@@ -1,46 +1,38 @@
-## User Paths
+# Routes
 
-```ruby
-/login
-/signup
+## HTML 
 
-/tasks
-/tasks/new
-/tasks/:id
-/tasks/:id/edit
+* `GET / StaticPagescontroller#root`
 
-/projects/new
-/projects/:id
-/projects/:id/edit
+## API Endpoints 
 
-/projects/:id/tasks
-/projects/:id/tasks/new
-/projects/:id/tasks/:id
-/projects/:id/tasks/:id/edit
-```
+### Users 
 
-API Paths
+* `GET /api/users` -returns user information for session.currentUser display
+* `POST /api/users` -posts new users to back end
+* `PATCH /api/users/:id` -edits user content following submission of update profile form
 
-```ruby
-GET /api/users
-POST /api/users
+### Tasks
 
-GET /api/tasks
-POST /api/tasks
-SHOW /api/tasks/:id
-PATCH /api/tasks/:id
-DELETE /api/tasks/:id
+* `GET /api/tasks` -returns all tasks (front end will filter)
+* `POST /api/tasks` -posts new task to back end
+* `SHOW /api/tasks/:id` -reveals detailed task information 
+* `PATCH /api/tasks/:id` -edits task content following user edit
 
-GET api/projects
-POST api/projects
-SHOW api/projects/:id
-PATCH api/projects/:id
-DELETE api/projects/:id
+### Projects
 
-GET api/projects/:id/tasks
-POST api/projects/:id/tasks
-SHOW api/projects/:id/tasks/:id
-PATCH api/projects/:id/tasks/:id
-DELETE api/projects/:id/tasks/:id
+* `POST api/projects` -posts new project to back end
+* `SHOW api/projects/:id` -shows all tasks for current project
+* `PATCH api/projects/:id` -edits project content following user edit
+* `DELETE api/projects/:id` -removes project
 
-```
+##Frontend Routes
+
+* `/` => redirects to `/app` if user is signed in; otherwise redirects to `/login`
+* `/login` -signup page
+* `/signup` -login page
+* `/app` -main view of all current user's tasks
+* `/app/task_id` -detailed view of specific task
+* `/app/project` -view specific project 
+* `/app/project/task_id` -detailed view of specific task in project view 
+
