@@ -104,41 +104,40 @@
 
 ### Components
 
-* MainApp
-  * `MainAppHeader`
-  * `MyTasksListContainer`
-    * `TaskListHeader`
-      * `NewTaskButton`
-    * `TaskListContainer`
-      * `TaskList`
-        * `TaskListIndex`
-          * `ToggleCompletionButton`
-          * `UpdateAssigneeButton`
-          * `UpdateDueDateButton`
-  * `ProjectTasksListContainer`
-    * `TaskListHeader`
-      * `NewTaskButton`
-      * `ProjectMembersContainer`
-        * `ProjectMemberLinks`
-    * `TaskListContainer`
-      * `TaskList`
-        * `TaskListIndex`
-          * `ToggleCompletionButton`
-          * `UpdateAssigneeButton`
-          * `UpdateDueDateButton`
-  * `TaskDetailContainer`
-    * `TaskDetailHeader`
-      * `UpdateAssigneeButton`
-      * `UpdateDueDateButton`
-    * `TaskDetailsContainer`
-      * `TaskName`
-      * `TaskDescription` 
-    * `SubtaskListContainer`
-      * `SubtaskList`
-        * `SubtaskListIndex`
-          * `ToggleCompletionButton`
-          * `UpdateAssigneeButton`
-          * `UpdateDueDateButton`
+* `MainAppHeader`
+* `MyTasksListContainer`
+  * `TaskListHeader`
+    * `NewTaskButton`
+  * `TaskListContainer`
+    * `TaskList`
+      * `TaskListIndex`
+        * `ToggleCompletionButton`
+        * `UpdateAssigneeButton`
+        * `UpdateDueDateButton`
+* `ProjectTasksListContainer`
+  * `TaskListHeader`
+    * `NewTaskButton`
+    * `ProjectMembersContainer`
+      * `ProjectMemberLinks`
+  * `TaskListContainer`
+    * `TaskList`
+      * `TaskListIndex`
+        * `ToggleCompletionButton`
+        * `UpdateAssigneeButton`
+        * `UpdateDueDateButton`
+* `TaskDetailContainer`
+  * `TaskDetailHeader`
+    * `UpdateAssigneeButton`
+    * `UpdateDueDateButton`
+  * `TaskDetailsContainer`
+    * `TaskName`
+    * `TaskDescription` 
+  * `SubtaskListContainer`
+    * `SubtaskList`
+      * `SubtaskListIndex`
+        * `ToggleCompletionButton`
+        * `UpdateAssigneeButton`
+        * `UpdateDueDateButton`
 
 
 
