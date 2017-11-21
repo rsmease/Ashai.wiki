@@ -51,19 +51,19 @@
 * Subtasks have all the features of normal tasks
 * Subtasks may not be deleted, only grayed out
 
-**## Workplaces (Bonus)**
+## **Workplaces (Bonus)**
 * Users may separate work tasks from personal tasks
 * Personal tasks are not visible to other users (authenticated routes)
 * Users may try to navigate to, but not access, the Night King workplace
 
-**## Due Dates (Bonus)**
+## **Due Dates (Bonus)**
 * Users may assign a task a due date
 * Users can reassign a task's due date
 * Due dates are formatted for 'friendly' names when they are less than a week away (e.g. Monday)
 * Due dates are red when they are past due
 * Due dates may be assigned with a calendar applet
 
-**## Task History (Bonus)**
+## **Task History (Bonus)**
 * Task history is visible on the task detail page
 * Subtask history is visible on the parent task's detail
 
