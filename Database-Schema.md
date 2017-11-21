@@ -11,7 +11,7 @@
 
 * user `has_many` tasks
 * user `has_and_belongs_to_many` projects (owner_id)
-* user `has_and_belongs_to_many' teams (owner_id)
+* user `has_and_belongs_to_many` teams (owner_id)
 
 
 ## tasks
