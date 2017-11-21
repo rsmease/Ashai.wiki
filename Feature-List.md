@@ -45,7 +45,7 @@
 * Users are team owners
 * Team owners may remove members from a team
 
-**## Subtasks (Bonus)**
+## **Subtasks (Bonus)**
 * Some tasks are children of other tasks 
 * Subtasks are not visible in the main task view, only in the task detail side panel
 * Subtasks have all the features of normal tasks
