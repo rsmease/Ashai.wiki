@@ -12,7 +12,8 @@
 
 ### Routes
 
-* `/welcome `
+* `/login `
+* `/signup`
 
 ### State
 
@@ -35,12 +36,12 @@
 
 ### Routes
 
-* /app
+* `/app`
 
 ### State
 
-* ui
-* session
+* `ui`
+* `session`
 
 ### Components
 
@@ -49,7 +50,6 @@
     * `TaskOptions`
       * `MyTasksButton`
       * `NewTaskButton`
-  * `SearchBar`
   * `UserOptionsContainer`
     * `UpgradeButton`
     * `UserProfile`
@@ -63,14 +63,14 @@
 
 ### Routes 
 
-* /app
+* `/app`
 
 ### State
 
-* session
-* teams
-* projects
-* ui
+* `session`
+* `teams`
+* `projects`
+* `ui`
 
 ### Components
 
@@ -89,18 +89,18 @@
 
 ### Routes 
 
-* /app
-* /app/tasks
-* /app/tasks/:id
-* /app/projects/:id
-* /app/teams/:id
+* `/app`
+* `/app/tasks`
+* `/app/tasks/:id`
+* `/app/projects/:id`
+* `/app/teams/:id`
 
 ### State
 
-* tasks
-* projects
-* teams
-* session
+* `tasks`
+* `projects`
+* `teams`
+* `session`
 
 ### Components
 
