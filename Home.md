@@ -1,4 +1,4 @@
-Asshai'i is an Asana clone inspired by Game of Thrones, designed to promote collaboration between warring kingdoms facing likely destruction at the hands of the Ice King. Asshai'i currently supports three languages: the Common Tongue, Low Valyrian and Dothraki. 
+Ashai is an Asana clone inspired by Game of Thrones, designed to promote collaboration between warring kingdoms facing likely destruction at the hands of the Ice King. Ashai currently supports three languages: the Common Tongue, Low Valyrian and Dothraki. 
 
 + [Feature List](https://github.com/rsmease/asshaii/wiki/Feature-List)
 + [Component Hierarchy](https://github.com/rsmease/asshaii/wiki/Component-Hierarchy)
